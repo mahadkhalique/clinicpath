@@ -1,0 +1,7 @@
+# compiled programs
+clinicpath
+*.exe
+*.o
+
+# private data
+data/real/
